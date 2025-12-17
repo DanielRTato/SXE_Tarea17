@@ -29,13 +29,14 @@ Durante la revisión se aplicaron las siguientes correcciones:
 ---
 ### Capturas de pantalla
 Vista de formulario.
-![1.PNG](../../img/1.PNG)
+![1.PNG](/img/1.PNG)
 
 Vista de lista.
-![2.PNG](../../img/2.PNG)
+![2.PNG](/img/2.PNG)
 
 Vista Kanban.
-![3.PNG](../../img/3.PNG)
+![3.PNG](/img/3.PNG)
 
 Datos guardados en la base de datos.
-![4.PNG](../../img/4.PNG)
+![4.PNG](/img/4.PNG)
+
