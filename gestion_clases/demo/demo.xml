@@ -1,0 +1,27 @@
+<odoo>
+    <data>
+        <record id="object0" model="gestion_clases.gestion_clases">
+            <field name="name">Diego Alonso</field>
+            <field name="phone">666666666</field>
+            <field name="address">García Barbón 25</field>
+            <field name="cursos">basico_medio_superior</field>
+            <field name="horas_mensuales">23</field>
+        </record>
+
+        <record id="object1" model="gestion_clases.gestion_clases">
+            <field name="name">Damian Nogueiras</field>
+            <field name="phone">777777777</field>
+            <field name="address">Policarpo Sanz 13</field>
+            <field name="cursos">solo_superior</field>
+            <field name="horas_mensuales">21</field>
+        </record>
+
+        <record id="object2" model="gestion_clases.gestion_clases">
+            <field name="name">Manuel Araujo</field>
+            <field name="phone">888888888</field>
+            <field name="address">Avda. Gran Vía 80</field>
+            <field name="cursos">medio_superior</field>
+            <field name="horas_mensuales">19</field>
+        </record>
+    </data>
+</odoo>
